@@ -1,0 +1,122 @@
+ /* General body styling */
+ body {
+    color: black;
+    font-family: Arial, sans-serif;
+ }
+
+ .header {
+    display: flex;
+    justify-content: space-between;
+    border:  1px solid black;
+ }
+
+ .logo{
+    width: 100px;;
+    padding: 0px  20px;
+ }
+
+ .nav-item > ul {
+    font-size: 20px;
+    display: flex;
+
+ }
+
+ .nav-item >ul >li {
+    padding: 10px;
+    margin: 10px;
+ }
+
+ .filter {
+    padding:  20px 10px;
+ }
+
+ .restaurent-card {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 320px;
+    border:  1px solid black;
+    margin: 10px;
+ }
+ .res-logo{
+   width : 250px;
+   height: 120px;
+ }
+
+ .restaurent-card h3 {
+    margin: 5px 5px;
+    padding: 0px;
+    color: black;
+ }
+
+ .restaurent-card:hover {
+   cursor: pointer;
+   border: 2px solid black;
+ }
+
+ .restaurent-container {
+   display: flex;
+   flex-wrap: wrap;
+   padding: 5px;
+  
+   justify-content: center;
+   align-items: center;
+ }
+
+ /* Shimmer animation for loading effect */
+ @keyframes shimmer {
+   0% {
+     background-position: -1000px 0;
+   }
+   100% {
+     background-position: 1000px 0;
+   }
+ }
+
+ .shimmer-card {
+   animation: shimmer 1.5s infinite;
+   background-image: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+   background-size: 1000px 100%;
+ }
+
+ /* Search input styling */
+ .search-input {
+   padding: 10px 15px;
+   margin: 10px;
+   borderRadius: 8px;
+   border: 1px solid #ddd;
+   width: 300px;
+   fontSize: 16px;
+   color: black;
+ }
+
+ .search-input:focus {
+   outline: none;
+   border: 2px solid #ff6b6b;
+ }
+
+ .filter_btn {
+   padding: 12px 25px;
+   margin: 10px;
+   borderRadius: 25px;
+   border: none;
+   backgroundColor: #ff6b6b;
+   color: black;
+   fontSize: 15px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: all 0.3s ease;
+   box-shadow: 0 4px 8px rgba(255, 107, 107, 0.3);
+   
+ }
+
+ .filter_btn:hover {
+   backgroundColor: #ff5252;
+   transform: translateY(-2px);
+   box-shadow: 0 6px 12px rgba(255, 107, 107, 0.4);
+ }
+
+ .filter_btn:active {
+   transform: translateY(0);
+   box-shadow: 0 2px 4px rgba(255, 107, 107, 0.3);
+ }
